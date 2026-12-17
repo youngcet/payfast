@@ -1,3 +1,6 @@
+## 1.0.3+1
+- Updated README documentation and demo links.
+
 ## 1.0.3
 - Added `skipSummaryPage` property to skip the summary page and go directly into checkout
 - Bug fixes and performance improvements
