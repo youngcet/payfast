@@ -1,3 +1,7 @@
+## 1.0.3
+- Added `skipSummaryPage` property to skip the summary page and go directly into checkout
+- Bug fixes and performance improvements
+
 ## 1.0.2
 - Introduced new payment summary builder
 - Added `useSwipeToPay` property for swipe confirmation

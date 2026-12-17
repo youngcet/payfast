@@ -155,6 +155,9 @@ class PayFast extends StatefulWidget {
   /// transactions without processing real payments.
   final bool useSandBox;
 
+  /// Determines whether to skip the summary page and go directly into Payfast's Onsite Engine.
+  final bool skipSummaryPage;
+
   /// A map containing the necessary payment details.
   ///
   /// This map should include mandatory fields such as:
@@ -398,6 +401,7 @@ class PayFast extends StatefulWidget {
     this.summaryFooterAmountTextStyle,
     this.paymentSummaryBuilder,
     this.useSwipeToPay = true,
+    this.skipSummaryPage = false
   }) : assert(
          data.containsKey('merchant_id'),
          'Missing required key: merchant_id',
@@ -462,6 +466,10 @@ class _PayFastState extends State<PayFast> {
     }
 
     _validate();
+
+    if (widget.skipSummaryPage){
+      _loadPayFastPaymentEngine();
+    }
   }
 
   // Handles the payment process by displaying the WebView.
@@ -799,6 +807,10 @@ class _PayFastState extends State<PayFast> {
         widget.data,
         _processPayment,
       );
+    }
+
+    if (widget.skipSummaryPage) {
+      return const SizedBox.shrink();
     }
 
     return SummaryWidget(

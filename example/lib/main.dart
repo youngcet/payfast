@@ -148,6 +148,7 @@ class _MyHomePageState extends State<MyHomePage> {
                               'https://youngcet.github.io/sandbox_payfast_onsite_payments/',
                           onPaymentCancelled: paymentCancelled,
                           onPaymentCompleted: paymentCompleted,
+                          skipSummaryPage: true, // skips the default summary page and goes directly into checkout
                         ),
                       ),
                     ),
