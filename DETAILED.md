@@ -18,9 +18,18 @@ Integrate **PayFast payments** into your Flutter app with ease. This package is 
 <a href="https://pub.dev/packages/payfast"><img src="https://badgen.net/pub/likes/payfast" alt="Pub Likes"></a>
 <a href="https://pub.dev/packages/payfast"><img src="https://badgen.net/pub/popularity/payfast" alt="Pub popularity"></a>
 
+---
+
 <p align="center">
-  <img src="https://github.com/youngcet/payfast/blob/main/doc/payfast_demo.gif?raw=true" height="500px" style="margin-right: 10px; border-radius: 12px; box-shadow: 0px 0px 10px rgba(0,0,0,0.2);">
-  <img src="https://github.com/youngcet/payfast/blob/main/doc/payfast_demo_live.gif?raw=true" height="500px" style="border-radius: 12px; box-shadow: 0px 0px 10px rgba(0,0,0,0.2);">
+  <img src="https://github.com/youngcet/payfast/blob/main/doc/banner.png?raw=true" style="border: 1px solid #ddd">
+</p>
+
+---
+
+<p align="center">
+Demo: 
+  <a href="https://github.com/youngcet/payfast/blob/main/doc/payfast_demo.gif?raw=true"> Sandbox</a> | 
+  <a href="https://github.com/youngcet/payfast/blob/main/doc/payfast_demo_live.gif?raw=true"> Live</a>
 </p>
 
 ---
