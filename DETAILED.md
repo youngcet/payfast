@@ -190,14 +190,18 @@ PayFast(
 )
 ```
 
-## Skipping the Summary Page
-If you have your own payment summary details page, you can skip the default summary page and go directly to checkout by setting `skipSummaryPage` to `true`. Default is `false`.
-
 <p align="center">
   <img src="https://github.com/youngcet/payfast/blob/main/doc/basic_app_screenshot.png?raw=true" height="600" width="280" style="border-radius: 8px; box-shadow: 0px 0px 10px rgba(0,0,0,0.15);"/>
 </p>
 
 ---
+
+## Skipping the Summary Page
+
+If you have your own payment summary details page or when you do not need one, you can skip the default summary page and go directly to checkout by setting `skipSummaryPage` to `true`. Default is `false`.
+
+---
+
 
 ## Features
 

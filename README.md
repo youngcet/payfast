@@ -82,7 +82,9 @@ class MyApp extends StatelessWidget {
 ```
 
 ## Skipping the Summary Page
+
 If you have your own payment summary details page or when you do not need one, you can skip the default summary page and go directly to checkout by setting `skipSummaryPage` to `true`. Default is `false`.
+
 ---
 
 ## Android & iOS Setup
